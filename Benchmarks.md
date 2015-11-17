@@ -13,6 +13,14 @@ Go version: 1.4.2
 * [GopherLua](https://github.com/yuin/gopher-lua/)
 * go-duktape
 
+| prog        | time  |
+| ------------|-------|
+|[otto](https://github.com/robertkrimen/otto)|200.13s|
+|[anko](https://github.com/mattn/anko)|231.19s|
+|[agora](https://github.com/PuerkitoBio/agora/)|149.33s|
+|[GopherLua](https://github.com/yuin/gopher-lua/)|8.39s|
+|**go-duktape**|**9.80s**|
+
 fib.js
 
 ```javascript
@@ -46,7 +54,7 @@ println(fib(35));
 ```bash
 $ time ./bin/anko fib.ank 
 9227465
-./bin/anko fib.ank  242.60s user 11.86s system 102% cpu 4:07.20 total
+./bin/anko fib.ank  231.19s user 8.61s system 102% cpu 3:53.68 total
 ```
 
 fib.agr
